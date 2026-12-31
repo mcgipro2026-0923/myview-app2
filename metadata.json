@@ -1,0 +1,6 @@
+{
+  "name": "MyView",
+  "description": "Wireless screen mirroring, live casting, synchronized whiteboard annotations, and instant screen capture studio.",
+  "requestFramePermissions": ["camera", "microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
